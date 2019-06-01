@@ -20,7 +20,7 @@ This document is compiled in order to provide insights and tips on how to perfor
     . http://crazyadmins.com/tune-hadoop-cluster-to-get-maximum-performance-part-2/
     . https://hortonworks.com/blog/how-to-plan-and-configure-yarn-in-hdp-2-0/
 
-
+![other parameters](https://github.com/tej-prash/SpatialHadoop-Scripts/blob/master/Pictures/other%20parameters.PNG)
 # Metrics collection
 1. Some useful tools for collecting system metrics such as CPU util, DIsk IO and so on are iostat and glances
 
